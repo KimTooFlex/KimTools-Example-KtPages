@@ -19,12 +19,12 @@ Every KimTools control is theme-aware. Toggling between Light and Dark Mode upda
 ## What This Project Demonstrates
 
 - **Kt-Pages** as a single-container navigation system, replacing multi-form WinForms architecture
-- **Designer Pages** — pages built visually inside the Kt-Pages designer, ideal for lightweight, frequently visited screens
-- **Kt-Page classes** — standalone `UserControl`-based pages with their own designer, code-behind, and lifecycle, ideal for larger or data-heavy modules
-- **Lazy loading** — Kt-Page classes are created only on first navigation, then cached in memory for subsequent visits
+- **Designer Pages** - pages built visually inside the Kt-Pages designer, ideal for lightweight, frequently visited screens
+- **Kt-Page classes** - standalone `UserControl`-based pages with their own designer, code-behind, and lifecycle, ideal for larger or data-heavy modules
+- **Lazy loading** - Kt-Page classes are created only on first navigation, then cached in memory for subsequent visits
 - **Built-in page transitions** via the `Transition` property, with no animation library required
 - **Automatic navigation history** for Back/Forward style navigation
-- **Extender Provider integration** — controls like `KtRadioButton` gain a `Page` property automatically, turning any compatible control into a navigation trigger
+- **Extender Provider integration** - controls like `KtRadioButton` gain a `Page` property automatically, turning any compatible control into a navigation trigger
 - **Light/Dark Mode theming** applied consistently across every control and page with a single toggle
 
 ---
@@ -76,4 +76,4 @@ This means there is a single, consistent navigation workflow regardless of how a
 
 ## License
 
-See [LICENSE](./LICENSE) for details.
+See [LICENSE](https://www.nuget.org/packages/KimTools.WinForms/26.7.1.13/License) for details.
